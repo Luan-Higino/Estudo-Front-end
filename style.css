@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo {
+    padding: 20px;
+}
+
+.bar {
+    background-color: #f5f5f5;
+    border-top: 1px solid #cdcdcd;
+    border-bottom: 1px solid #cdcdcd;
+    height: 15px;
+}
+
+.content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 200px 1fr 200px;
+}
+
+.sidebar {
+    padding: 15px;
+    border-right: 1px solid #cdcdcd;
+}
+
+.main {
+    padding: 15px;
+}
+
+.anchors {
+    padding: 15px;
+    border-left: 1px solid #cdcdcd;
+}
+
+.footer {
+    border-top: 1px solid #cdcdcd;
+    min-height: 100px;
+}
+
+.titulo {
+    padding-left: 35px;
+    margin-top: 0;
+}
+
+.titulo-body{
+    padding-right: 40px;
+    margin-top: 0;
+}
+
+.titulo-h1{
+    text-align: center;
+}
